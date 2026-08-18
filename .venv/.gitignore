@@ -1,0 +1,12 @@
+.venv/
+build/
+dist/
+__pycache__/
+*.pyc
+*.spec
+localpycs/
+base_library.zip
+warn-main.txt
+xref-main.html
+dados/
+output/
